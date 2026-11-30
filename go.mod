@@ -3,8 +3,8 @@ module github.com/go-composites/compose
 go 1.27.1
 
 require (
-	github.com/go-composites/error v0.0.0-20261104015158-766d8cb306ef
-	github.com/go-composites/result v0.0.0-20261106020326-f6bf56cd3d3f
+	github.com/go-composites/error v0.0.0-20261129154636-04297b092b70
+	github.com/go-composites/result v0.0.0-20261129154641-76a20e7f0de3
 	github.com/onsi/ginkgo/v2 v2.34.0
 	github.com/onsi/gomega v1.44.0
 )
