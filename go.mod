@@ -4,8 +4,8 @@ go 1.27.1
 
 require (
 	github.com/go-composites/error v0.0.0-20261210101038-26b1806a5448
-	github.com/go-composites/result v0.0.0-20261201102602-d01bf3019126
-	github.com/onsi/ginkgo/v2 v2.36.0
+	github.com/go-composites/result v0.0.0-20261212114449-994f5bb66531
+	github.com/onsi/ginkgo/v2 v2.37.0
 	github.com/onsi/gomega v1.45.0
 )
 
