@@ -6,8 +6,8 @@ github.com/gkampitakis/ciinfo v0.3.5 h1:DBDxDsyaU4NPX5cP9xb0GtrexgeVHprzN3GnJnES
 github.com/gkampitakis/ciinfo v0.3.5/go.mod h1:1NIwaOcFChN4fa/B0hEBdAb6npDlFL8Bwx4dfRLRqAo=
 github.com/gkampitakis/go-snaps v0.5.26 h1:VfkeOaXuasUbZlG9iS+e5yzFeVpmtLmAJnaDYTPq0wI=
 github.com/gkampitakis/go-snaps v0.5.26/go.mod h1:uy3lVzCCRRsAwYqSocyw5fY8xRLCYEfqoOJNxr8HonM=
-github.com/go-composites/error v0.0.0-20261214095210-2914cde48bfc h1:xKqZBOnQeD+JnP3yKAnPeAEij1T0KkDw2QcoOcoeZYA=
-github.com/go-composites/error v0.0.0-20261214095210-2914cde48bfc/go.mod h1:+jMvFF5nZARYJ1mbyntyKLpBH7Gr5WNgUWHvO58OZhA=
+github.com/go-composites/error v0.0.0-20261218011107-4548a2e9a8b4 h1:6pbWNSLnUBzC2RLNxR2RcIrH1UDtoavJh7kYNHCexAM=
+github.com/go-composites/error v0.0.0-20261218011107-4548a2e9a8b4/go.mod h1:FCZMJtXZTR1AhupKCuJT730IDLJVNRvCtkB/kdxeeRI=
 github.com/go-composites/null v0.0.0-20261129154630-ed7a55b36d76 h1:4BbtLIZsz6k1Rbi5/9gQbJ0GkvtesOi8/ouz2YVpEhM=
 github.com/go-composites/null v0.0.0-20261129154630-ed7a55b36d76/go.mod h1:LDeybE7/67ZQOTbvo/ciq0kGnmJ/0cJuXJKJLXcG01g=
 github.com/go-composites/result v0.0.0-20261212114449-994f5bb66531 h1:BdHLoNh7YdaL+F3+8vO3nRoo7yTkLcawMdyaZGOz1tg=
