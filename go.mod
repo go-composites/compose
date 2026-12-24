@@ -3,10 +3,10 @@ module github.com/go-composites/compose
 go 1.27.1
 
 require (
-	github.com/go-composites/error v0.0.0-20261214095210-2914cde48bfc
-	github.com/go-composites/result v0.0.0-20261212114449-994f5bb66531
-	github.com/onsi/ginkgo/v2 v2.38.0
-	github.com/onsi/gomega v1.46.0
+	github.com/go-composites/error v0.0.0-20261221005537-a63d09d9f61a
+	github.com/go-composites/result v0.0.0-20261223015924-82d5df1de867
+	github.com/onsi/ginkgo/v2 v2.40.2
+	github.com/onsi/gomega v1.47.4
 )
 
 require (
@@ -15,7 +15,7 @@ require (
 	github.com/go-logr/logr v1.4.4 // indirect
 	github.com/go-task/slim-sprig/v3 v3.0.0 // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
-	github.com/google/pprof v0.0.0-20261211224611-a146631e369a // indirect
+	github.com/google/pprof v0.0.0-20261213200306-ca7c90aa472b // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
 	golang.org/x/mod v0.44.0 // indirect
 	golang.org/x/net v0.65.0 // indirect
